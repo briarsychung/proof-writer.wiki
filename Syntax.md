@@ -1,3 +1,2 @@
-Independent symbols: ``a ``ABC or ``t ``ABC
-
-Dependent symbols: ``s AB`` or ``r AB``
+Independent symbols: $'a ABC$
+Dependent symbols: $'s AB'$
