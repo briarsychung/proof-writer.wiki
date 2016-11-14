@@ -1,6 +1,7 @@
 # Version 0
 ## v0 (11-13-2016)
 * Initial upload
+
 ## v0.1 (11-14-2016)
 * Added congruent, parallel, and perpendicular signs
 * Added guide
