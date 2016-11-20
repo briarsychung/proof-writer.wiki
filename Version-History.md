@@ -9,3 +9,8 @@
 * Text wrapping
 * Made syntax simpler
 * Tweaked LaTeX formatting
+
+## v0.1.1 (11-20-2016)
+* Added quadrilateral sign
+* Made reasons parsed
+* Bug fixes
