@@ -3,7 +3,9 @@
 * Initial upload
 
 ## v0.1 (11-15-2016)
-* Added congruent, parallel, and perpendicular signs
+* Added congruent sign
+* Added parallel sign
+* Added perpendicular sign
 * Added guide
 * Added line references
 * Text wrapping
@@ -13,4 +15,12 @@
 ## v0.1.1 (11-20-2016)
 * Added quadrilateral sign
 * Made reasons parsed
+* Bug fixes
+
+## v0.2 (11-25-2016)
+* Added not congruent
+* Added not parallel
+* Added not perpendicular
+* Cleaned up syntax
+* Reasons are parsed differently
 * Bug fixes
