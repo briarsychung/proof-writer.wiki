@@ -1,3 +1,7 @@
-Independent symbols: $'a ABC$, Dependent symbols: $'s AB'$
+To output LaTeX code: $'a ABC'c 'a ABC$
 
-The program uses Grave symbols (the key to the left of [1 / !], or [~ / `])
+Outputs: `$\angle ABC\cong \angle ABC$`
+
+To out put a reason: Definition of 'c
+
+Outputs: Definition of congruent
