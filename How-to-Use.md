@@ -4,11 +4,17 @@ The spinbox at the top left is the proof number.
 
 The two blank spaces at the top are for givens and reasons.
 
-The buttons are a bit self explanatory.
-
 After those, there are the lines for statements and reasons.
 
 Line references are on the right.
+
+# Toolbar
+
+The LaTeX button will copy LaTeX code onto the clipboard.
+
+The save and open feature uses `.proof` files.
+
+Insert at / Remove at will use the number selected in the spinbox
 
 # Syntax
 
