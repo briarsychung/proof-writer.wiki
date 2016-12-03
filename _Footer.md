@@ -1,2 +1,2 @@
 ### Proof Writer Wiki
-Last update: 0.2 (11-25-2016)
+Last update: 0.3 (12-3-2016)
