@@ -12,7 +12,7 @@
 * Made syntax simpler
 * Tweaked LaTeX formatting
 
-## v0.1.1 (11-20-2016)
+### v0.1.1 (11-20-2016)
 * Added quadrilateral sign
 * Made reasons parsed
 * Bug fixes
@@ -23,4 +23,11 @@
 * Added not perpendicular
 * Cleaned up syntax
 * Reasons are parsed differently
+* Bug fixes
+
+## v0.3 (12-3-2016)
+* Added support for `.proof`
+* Added saving feature
+* Added error dialogues
+* Re-worked GUI
 * Bug fixes
