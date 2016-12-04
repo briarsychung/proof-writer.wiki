@@ -31,3 +31,7 @@
 * Added error dialogues
 * Re-worked GUI
 * Bug fixes
+
+## v0.4 (12-4-2016)
+* Added padding and frames
+* Bug fixes
