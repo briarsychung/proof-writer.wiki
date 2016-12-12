@@ -35,3 +35,7 @@
 ## v0.4 (12-4-2016)
 * Added padding and frames
 * Bug fixes
+
+### v0.4.1 (12-11-2016)
+* Only accepts `.proof`
+* Bug fixes
