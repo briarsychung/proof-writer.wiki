@@ -3,33 +3,26 @@
 * Initial upload
 
 ## v0.1 (11-15-2016)
-* Added congruent sign
-* Added parallel sign
-* Added perpendicular sign
-* Added guide
-* Added line references
-* Text wrapping
+* Added congruent, parallel, and perpendicular
+* Added guide and line references
+* Added text wrapping and tweaked formatting
 * Made syntax simpler
-* Tweaked LaTeX formatting
 
 ### v0.1.1 (11-20-2016)
-* Added quadrilateral sign
-* Made reasons parsed
+* Added quadrilateral
+* Reasons are now parsed
 * Bug fixes
 
 ## v0.2 (11-25-2016)
-* Added not congruent
-* Added not parallel
-* Added not perpendicular
-* Cleaned up syntax
-* Reasons are parsed differently
+* Added not equal, not congruent, not parallel, not perpendicular
+* Cleaned up syntax, removed dependent symbols
+* Reasons are now translated
 * Bug fixes
 
 ## v0.3 (12-3-2016)
-* Added support for `.proof`
-* Added saving feature
+* Added support for `.proof, adding and opening
 * Added error dialogues
-* Re-worked GUI
+* Re-worked GUI, removed guide
 * Bug fixes
 
 ## v0.4 (12-4-2016)
@@ -37,5 +30,8 @@
 * Bug fixes
 
 ### v0.4.1 (12-11-2016)
-* Only accepts `.proof`
+* Program only saves and opens `.proof`
 * Bug fixes
+
+## v0.5 (12-13-2016)
+* Re-worked parsing, math mode parses, normal mode translates
