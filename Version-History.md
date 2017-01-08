@@ -38,6 +38,6 @@
 * Math mode will parse to math signs
 * Text mode will replace key with word
 
-## v0.5.1 (1-8-2017)
+### v0.5.1 (1-8-2017)
 * Added therefore sign
 * Title bar of window shows file name
