@@ -20,7 +20,7 @@
 * Bug fixes
 
 ## v0.3 (12-3-2016)
-* Added support for `.proof, adding and opening
+* Added support for `.proof`, adding and opening
 * Added error dialogues
 * Re-worked GUI, removed guide
 * Bug fixes
