@@ -34,4 +34,10 @@
 * Bug fixes
 
 ## v0.5 (12-13-2016)
-* Re-worked parsing, math mode parses, normal mode translates
+* Re-worked parsing
+* Math mode will parse to math signs
+* Text mode will replace key with word
+
+## v0.5.1 (1-8-2017)
+* Added therefore sign
+* Title bar of window shows file name
