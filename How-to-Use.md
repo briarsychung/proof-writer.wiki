@@ -18,10 +18,6 @@ Insert at / Remove at will use the number selected in the spinbox
 
 # Syntax
 
-To output LaTeX code: $'a ABC'c 'a ABC$
+If enclosed by dollar signs, the code will output a math command:
 
-Outputs: `$\angle ABC\cong \angle ABC$`
-
-To out put a reason: Definition of 'c
-
-Outputs: Definition of congruent
+`$'a ABC'c'a DEF$` -> `$\angle ABC\cong\angle DEF$`
