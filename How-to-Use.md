@@ -21,3 +21,7 @@ Insert at / Remove at will use the number selected in the spinbox
 If enclosed by dollar signs, the code will output a math command:
 
 `$'a ABC'c'a DEF$` -> `$\angle ABC\cong\angle DEF$`
+
+If not, the code will output regular text:
+
+`Any two right angles are 'c` -> `Any two right angles are congruent`
