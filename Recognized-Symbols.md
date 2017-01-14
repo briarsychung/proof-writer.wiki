@@ -9,6 +9,8 @@
 * r: Ray
 * l: Line
 * q: Quadrilateral 
-* n: Not congruent
+* n: Not equal
+* nc: Not congruent
 * npar: Not parallel
 * nper: Not perpendicular 
+* th: Therefore
