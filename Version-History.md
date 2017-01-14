@@ -41,3 +41,9 @@
 ### v0.5.1 (1-8-2017)
 * Added therefore sign
 * Title bar of window shows file name
+
+### v0.5.3 (1-14-2017)
+* Now supports PDF files
+* Changed title bar
+* Cleaned up LaTeX code and format
+* Bug fixes
