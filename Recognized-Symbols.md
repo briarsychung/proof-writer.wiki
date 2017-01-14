@@ -1,15 +1,15 @@
 # Symbols
-* a: Angle
-* t: Triangle
-* q: Quadrilateral
-* s: Segment
-* r: Ray
-* l: Line
-* th: Therefore
-* c: Congruent
-* par: Parallel
-* per: Perpendicular
-* n: Not equal
-* nc: Not congruent
-* npar: Not parallel
-* nper: Not perpendicular 
+* a: Angle (`\angle`)
+* t: Triangle (`\triangle`)
+* q: Quadrilateral (`\square`)
+* s: Segment (`\overline{}`)
+* r: Ray (`\overrightarrow{}`)
+* l: Line (`\overleftrightarrow{}`)
+* th: Therefore (`\therefore`)
+* c: Congruent (`\cong`)
+* par: Parallel (`\|`)
+* per: Perpendicular (`\perp`)
+* n: Not equal (`\ne`)
+* nc: Not congruent (`\ncong`)
+* npar: Not parallel (`\nparellel`)
+* nper: Not perpendicular (`\not\perp`)
