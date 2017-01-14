@@ -42,6 +42,9 @@
 * Added therefore sign
 * Title bar of window shows file name
 
+### v0.5.2 ()
+* Re-organized options bar
+
 ### v0.5.3 (1-14-2017)
 * Now supports PDF files
 * Changed title bar
