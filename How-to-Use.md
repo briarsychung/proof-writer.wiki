@@ -1,20 +1,14 @@
+# Installing
+
+## Mac
+
+First, download the code from [here](https://github.com/Nichodon/proof-writer/blob/master/interface.py), and save it to a folder (for example, Desktop). Make sure it is saved as a .py file (for example, `interface.py`). Next, open terminal. Navigate to the folder (for example, `cd Desktop`). Then run `python [filename].py` (for example, `python interface.py`).
+
 # The Interface
-
-The spinbox at the top left is the proof number.
-
-The two blank spaces at the top are for givens and reasons.
-
-After those, there are the lines for statements and reasons.
-
-Line references are on the right.
-
-# Toolbar
-
-The LaTeX button will copy LaTeX code onto the clipboard.
-
-The save and open feature uses `.proof` files.
-
-Insert at / Remove at will use the number selected in the spinbox
+* The number box at the top left is the proof number.
+* The two blank spaces at the top are for givens and reasons.
+* After those, there are the lines for statements and reasons.
+* Line references are on the right.
 
 # Syntax
 
