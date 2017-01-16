@@ -1,5 +1,5 @@
 # Installing
-First, download the code from [here](https://github.com/Nichodon/proof-writer/blob/master/interface.py). Make sure it is saved as a .py file (for example, `interface.py`). Run it.
+First, download the code from [here](https://github.com/Nichodon/proof-writer/blob/master/interface.py). Make sure it is saved as a .py file (for example, `interface.py`). Now run it. On Mac, you might need to use terminal. Save it to the desktop, then run these lines: `cd Desktop`, `python interface.py`.
 # The Interface
 * The number box at the top left is the proof number.
 * The two blank spaces at the top are for givens and reasons.
