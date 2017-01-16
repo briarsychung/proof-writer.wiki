@@ -50,3 +50,10 @@
 * Changed title bar
 * Cleaned up LaTeX code and format
 * Bug fixes
+
+## v0.6 (1-15-2017)
+* Added title bar menu cascades
+* Added keyboard shortcuts
+* Added creating new proof
+* Printing prompts saving file
+* Bug fixes
