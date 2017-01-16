@@ -1,3 +1,4 @@
+**[Home](https://github.com/Nichodon/proof-writer/wiki)**
 # Version 0
 ## v0 (11-13-2016)
 * Initial upload
