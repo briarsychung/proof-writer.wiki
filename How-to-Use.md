@@ -17,4 +17,8 @@ If not, the code will output regular text:
 
 `Any two right angles are 'c` -> `Any two right angles are congruent`
 
-IMPORTANT NOTE: You must put at least some text in the top two entries. That is a bug that will be fixed in the future.
+# Known Bugs
+Hopefully this list will be kept short!
+* `.proof` will not save givens or proves
+* Removing lines that don't exist is possible
+* Tab order is messed up after inserting
