@@ -1,7 +1,4 @@
 # Installing
-## Mac
-First, download the code from [here](https://github.com/Nichodon/proof-writer/blob/master/interface.py), and save it to a folder (for example, Desktop). Make sure it is saved as a .py file (for example, `interface.py`). Next, open terminal. Navigate to the folder (for example, `cd Desktop`). Then run `python [filename].py` (for example, `python interface.py`).
-## Windows
 First, download the code from [here](https://github.com/Nichodon/proof-writer/blob/master/interface.py). Make sure it is saved as a .py file (for example, `interface.py`). Run it.
 # The Interface
 * The number box at the top left is the proof number.
