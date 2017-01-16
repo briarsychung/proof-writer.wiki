@@ -17,6 +17,11 @@ If not, the code will output regular text:
 
 `Any two right angles are 'c` -> `Any two right angles are congruent`
 
+# Printing LaTeX
+First click `File->LaTeX` or press `Ctrl`-`P`. A save prompt will open.
+Choose "Lonely Proof" if the proof is to be displayed by itself.
+Do not choose "Lonely Proof" if the proof is to be nested in a list.
+
 # Known Bugs
 Hopefully this list will be kept short!
 * `.proof` will not save givens or proves
