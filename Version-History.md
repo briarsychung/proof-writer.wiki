@@ -42,7 +42,7 @@
 * Added therefore sign
 * Title bar of window shows file name
 
-### v0.5.2 ()
+### v0.5.2 (1-9-2017)
 * Re-organized options bar
 
 ### v0.5.3 (1-14-2017)
