@@ -1,4 +1,4 @@
 ### Proof Writer Wiki
 Last update: 0.6 (1-15-2017)
 
-Upcoming: 0.7
+Upcoming: Version 1
