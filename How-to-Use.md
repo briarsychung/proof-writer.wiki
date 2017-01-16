@@ -15,3 +15,5 @@ If enclosed by dollar signs, the code will output a math command:
 If not, the code will output regular text:
 
 `Any two right angles are 'c` -> `Any two right angles are congruent`
+
+IMPORTANT NOTE: You must put at least some text in the top two entries. That is a bug that will be fixed in the future.
