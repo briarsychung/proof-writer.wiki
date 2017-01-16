@@ -1,3 +1,4 @@
+**[Home](https://github.com/Nichodon/proof-writer/wiki)**
 # Symbols
 * a: Angle (`\angle`)
 * t: Triangle (`\triangle`)
