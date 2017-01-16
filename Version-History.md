@@ -57,3 +57,8 @@
 * Added creating new proof
 * Printing prompts saving file
 * Bug fixes
+
+### v0.6.1 (1-16-2017)
+* Added support for lonely and nested proofs
+* New file will prompt a save
+* Bug fixes
