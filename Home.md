@@ -1,4 +1,4 @@
-Welcome to the proof-writer wiki!
+Welcome to the LPE Wiki!
 
 Pages:
 * [Installation and syntax](https://github.com/Nichodon/proof-writer/wiki/How-to-Use)
