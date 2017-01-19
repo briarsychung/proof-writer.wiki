@@ -63,3 +63,7 @@
 * Added support for lonely and nested proofs
 * New file will prompt a save
 * Bug fixes
+
+### v0.6.2 (1-18-2017)
+* Updating prompt windows
+* Bug fixes
