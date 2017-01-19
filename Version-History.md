@@ -65,5 +65,5 @@
 * Bug fixes
 
 ### v0.6.2 (1-18-2017)
-* Updating prompt windows
+* Updated prompt windows
 * Bug fixes
