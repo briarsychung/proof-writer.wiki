@@ -16,4 +16,5 @@
 * nc: Not congruent (`\ncong`)
 * npar: Not parallel (`\nparellel`)
 * nper: Not perpendicular (`\not\perp`)
+
 [1] Upcoming
