@@ -7,10 +7,13 @@
 * r: Ray (`\overrightarrow{}`)
 * l: Line (`\overleftrightarrow{}`)
 * th: Therefore (`\therefore`)
+* d: Degree (`^{\circ}`)[1]
+* f: Fraction (`\frac{}{}`)[1]
 * c: Congruent (`\cong`)
-* par: Parallel (`\|`)
+* par: Parallel (`\parallel`)
 * per: Perpendicular (`\perp`)
 * n: Not equal (`\ne`)
 * nc: Not congruent (`\ncong`)
 * npar: Not parallel (`\nparellel`)
 * nper: Not perpendicular (`\not\perp`)
+[1] Upcoming
