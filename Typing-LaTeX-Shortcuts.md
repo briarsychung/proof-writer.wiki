@@ -19,5 +19,3 @@ All shortcuts in normal mode are independent.
 Command modifiers are represented by at signs (`@`). They append the following string to the shortcut, so `parallelogram` can be notated as `'par@ogram`, and `Corresponding parts of congruent triangles` can be notated as `Corresponding parts of 'c 't@s are 'c`.
 ## Uppercase Command
 Shortcuts will output words with the first letter capitalized if the first letter of the shortcut is capitalized, which can be useful for theorem and postulate names (`The 'A Addition Postulate` `->` `The Angle Addition Postulate`).
-
-See also: **[List of shortcuts](https://github.com/Nichodon/proof-writer/wiki/Recognized-Shortcuts)**
