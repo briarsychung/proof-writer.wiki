@@ -7,11 +7,6 @@ First, download the code from [here](https://github.com/Nichodon/proof-writer/bl
 * After those, there are the lines for statements and reasons.
 * Line references are on the right.
 
-# Printing LaTeX
-First click `File->LaTeX` or press `Ctrl`-`P`. A save prompt will open.
-Choose "Lonely Proof" if the proof is to be displayed by itself.
-Do not choose "Lonely Proof" if the proof is to be nested in a list.
-
 # Known Bugs
 Hopefully this list will be kept short!
 * `.proof` will not save givens or proves
