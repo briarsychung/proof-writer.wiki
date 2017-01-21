@@ -67,3 +67,11 @@
 ### v0.6.2 (1-18-2017)
 * Updated prompt windows
 * Bug fixes
+
+## v0.7 (1-21-2017)
+* Added degree sign and fractions
+* Added command modifiers
+* Added uppercase commands
+* Added LaTeX options for printing
+* Added Mac command shortcuts
+* Bug fixes
