@@ -7,16 +7,6 @@ First, download the code from [here](https://github.com/Nichodon/proof-writer/bl
 * After those, there are the lines for statements and reasons.
 * Line references are on the right.
 
-# Syntax
-
-If enclosed by dollar signs, the code will output a math command:
-
-`$'a ABC'c'a DEF$` -> `$\angle ABC\cong\angle DEF$`
-
-If not, the code will output regular text:
-
-`Any two right angles are 'c` -> `Any two right angles are congruent`
-
 # Printing LaTeX
 First click `File->LaTeX` or press `Ctrl`-`P`. A save prompt will open.
 Choose "Lonely Proof" if the proof is to be displayed by itself.
