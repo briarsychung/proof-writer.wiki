@@ -20,4 +20,4 @@ Command modifiers are represented by at signs (`@`). They append the following s
 ## Uppercase Command
 Shortcuts will output words with the first letter capitalized if the first letter of the shortcut is capitalized, which can be useful for theorem and postulate names (`The 'A Addition Postulate` `->` `The Angle Addition Postulate`).
 
-See also: **[List of shortcuts](https://github.com/Nichodon/proof-writer/wiki/Recognized-Symbols)**
+See also: **[List of shortcuts](https://github.com/Nichodon/proof-writer/wiki/Recognized-Shortcuts)**
