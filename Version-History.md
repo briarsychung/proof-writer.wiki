@@ -76,3 +76,11 @@
 * Added Mac command shortcuts
 * Added edit menu cascade
 * Bug fixes
+
+## v0.8 (1-22-2017)
+* Added padding to options prompt
+* Options prompt cannot be minimized
+* Restricted resizing
+* Program will stay on top
+* Corrected removing and inserting
+* Bug fixes
