@@ -74,4 +74,5 @@
 * Added uppercase commands
 * Added LaTeX options for printing
 * Added Mac command shortcuts
+* Added edit menu cascade
 * Bug fixes
