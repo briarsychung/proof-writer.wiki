@@ -1,10 +1,11 @@
 **[Home](https://github.com/Nichodon/proof-writer/wiki)**
-# Version 0.8.0
+# Version 0.9
 * More menu options
 * Save givens and proves in `.proof` file
 * Make `.proof` compatible with other platforms
-* Fix tab order and removing
+* Line selections
 
-# Version 1.0.0
+# Version 1
 * LaTeX document editor
 * Figure drawing
+* Full LaTeX proof IDE
