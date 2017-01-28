@@ -1,2 +1,2 @@
 ### LaTeX Proof Editor Wiki
-Last update: 0.7 (1-21-2017)
+Last update: 0.8.1 (1-28-2017)
