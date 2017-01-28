@@ -11,4 +11,3 @@ First, download the code from [here](https://github.com/Nichodon/proof-writer/bl
 Hopefully this list will be kept short!
 * `.proof` will not save givens or proves
 * Removing lines that don't exist is possible
-* Tab order is messed up after inserting
