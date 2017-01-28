@@ -85,6 +85,6 @@
 * Corrected removing and inserting
 * Bug fixes
 
-## v0.8.1 (1-28-2017)
+### v0.8.1 (1-28-2017)
 * More Mac shortcut optimizations
 * Bug fixes
