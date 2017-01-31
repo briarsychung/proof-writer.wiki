@@ -1,5 +1,5 @@
 **[Home](https://github.com/Nichodon/proof-writer/wiki)**
-# Symbols
+# Symbol Shortcuts
 * a: Angle (`\angle`)
 * t: Triangle (`\triangle`)
 * q: Quadrilateral (`\square`)
@@ -16,3 +16,11 @@
 * nc: Not congruent (`\ncong`)
 * npar: Not parallel (`\nparellel`)
 * nper: Not perpendicular (`\not\perp`)
+# Keyboard Shortcuts
+* New file: `Ctrl - N`
+* Open file: `Ctrl - O`
+* Save file: `Ctrl - S`
+* Print LaTeX: `Ctrl - P`
+* Target movement: `Ctrl - Up` and `Ctrl - Down`
+* Insert or remove: `Ctrl - Equals` and `Ctrl - Hyphen`
+* Insert at end: `Ctrl - Enter`
