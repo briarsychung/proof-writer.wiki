@@ -7,6 +7,9 @@ First, download the code from [here](https://github.com/Nichodon/proof-writer/bl
 * After those, there are the lines for statements and reasons.
 * Line references are on the right.
 
+## Navigating
+To insert lines, move the target selector to the desired line with `Ctrl - Up` and `Ctrl - Down`. Insert or remove with `Ctrl - Equals` and `Ctrl - Hyphen`.
+
 # Known Bugs
 Hopefully this list will be kept short!
 * `.proof` will not save givens or proves
