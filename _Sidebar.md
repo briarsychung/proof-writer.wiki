@@ -1,5 +1,5 @@
 ### Statistics
 
-* 954 additions
-* 502 deletions
-* 17 Versions
+* 1091 additions
+* 557 deletions
+* 18 Versions
