@@ -1,6 +1,6 @@
 **[Home](https://github.com/Nichodon/proof-writer/wiki)**
 
-First, click `File -> LaTeX` or press `Ctrl-P`. A save prompt will open, then the LaTeX option window.
+First, press `Ctrl - P`. A save prompt will open, then the LaTeX option window.
 
 # Lonely Proofs
 If the proof is to be compiled by itself, choose lonely proof.
