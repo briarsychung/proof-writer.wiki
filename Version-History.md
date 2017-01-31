@@ -88,3 +88,9 @@
 ### v0.8.1 (1-28-2017)
 * More Mac shortcut optimizations
 * Bug fixes
+
+## v0.9 (1-30-2017)
+* Added target selector
+* Added new keyboard shortcuts
+* Added title bar
+* Moved all buttons to menu cascades
