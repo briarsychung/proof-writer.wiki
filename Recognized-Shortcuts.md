@@ -16,6 +16,7 @@
 * nc: Not congruent (`\ncong`)
 * npar: Not parallel (`\nparellel`)
 * nper: Not perpendicular (`\not\perp`)
+
 # Keyboard Shortcuts
 * New file: `Ctrl - N`
 * Open file: `Ctrl - O`
