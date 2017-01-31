@@ -8,7 +8,7 @@ First, download the code from [here](https://github.com/Nichodon/proof-writer/bl
 * Line references are on the right.
 
 ## Navigating
-To insert lines, move the target selector to the desired line with `Ctrl - Up` and `Ctrl - Down`. Insert or remove with `Ctrl - Equals` and `Ctrl - Hyphen`.
+To insert lines, move the target selector to the desired line with `Ctrl - Up` and `Ctrl - Down`. Insert or remove with `Ctrl - Equals` and `Ctrl - Hyphen`. To insert a line at the end, use `Ctrl - Enter`.
 
 # Known Bugs
 Hopefully this list will be kept short!
