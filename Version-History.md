@@ -94,3 +94,7 @@
 * Added new keyboard shortcuts
 * Added title bar
 * Moved all buttons to menu cascades
+
+### v0.9.1 (2-4-2017)
+* Added square root and multiplication symbols
+* More Mac shortcut optimizations
