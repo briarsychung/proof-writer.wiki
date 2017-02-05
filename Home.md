@@ -1,4 +1,4 @@
-Welcome to the LPE Wiki!
+Welcome to the LPE Documentation!
 
 Pages:
 * Using LPE:
