@@ -98,3 +98,6 @@
 ## v0.9.1 (2-4-2017)
 * Added square root and multiplication symbols
 * More Mac shortcut optimizations
+
+# v0.10 (2-5-2017)
+* Added undoing and redoing
