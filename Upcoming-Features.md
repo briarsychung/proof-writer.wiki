@@ -1,5 +1,5 @@
 **[Home](https://github.com/Nichodon/proof-writer/wiki)**
-# Version 0.10
+# Version 0.11
 * More menu options
 * Save givens and proves in `.proof` file
 * Make `.proof` compatible with other platforms
