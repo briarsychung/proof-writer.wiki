@@ -7,7 +7,7 @@ The shortcut always starts with a grave accent which is followed directly by the
 
 `$'a ABC'c'a DEF$` `->` `$\angle ABC\cong\angle DEF$`
 
-Most shortcuts are independent symbols. However, `'s`, `'r` and `'l` are not. These shortcuts will take the next string of characters before the next stop as an inset. For example:
+Most shortcuts are independent symbols. However, `'s`, `'r`, `'l`, and `'sq` are not. These shortcuts will take the next string of characters before the next stop as an inset. For example:
 
 `$'s AB'c's CD$` `->` `$\overline{AB}\cong\overline{CD}$`
 # Normal Mode
