@@ -3,12 +3,9 @@
 * a: Angle (`\angle`)
 * t: Triangle (`\triangle`)
 * q: Quadrilateral (`\square`)
-* s: Segment (`\overline{}`)
-* r: Ray (`\overrightarrow{}`)
-* l: Line (`\overleftrightarrow{}`)
 * th: Therefore (`\therefore`)
 * d: Degree (`^{\circ}`)
-* f: Fraction (`\frac{}{}`)
+* m: Multiplication (`\times`)
 * c: Congruent (`\cong`)
 * par: Parallel (`\parallel`)
 * per: Perpendicular (`\perp`)
@@ -16,6 +13,11 @@
 * nc: Not congruent (`\ncong`)
 * npar: Not parallel (`\nparellel`)
 * nper: Not perpendicular (`\not\perp`)
+* s: Segment (`\overline{}`)
+* r: Ray (`\overrightarrow{}`)
+* l: Line (`\overleftrightarrow{}`)
+* sq: Square root (`\sqrt{}`)
+* f: Fraction (`\frac{}{}`)
 
 # Keyboard Shortcuts
 > Note: On macOS, use `Cmd` instead of `Ctrl`.
