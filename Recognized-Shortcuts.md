@@ -22,6 +22,7 @@
 * Open file: `Ctrl - O`
 * Save file: `Ctrl - S`
 * Print LaTeX: `Ctrl - P`
+* Undo and redo: `Ctrl-Z` and `Ctrl - Y`
 * Target movement: `Ctrl - Up` and `Ctrl - Down`
-* Insert or remove: `Ctrl - Equals` and `Ctrl - Hyphen`
+* Insert and remove: `Ctrl - Equals` and `Ctrl - Hyphen`
 * Insert at end: `Ctrl - Enter`
