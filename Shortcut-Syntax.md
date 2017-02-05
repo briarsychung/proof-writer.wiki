@@ -12,7 +12,7 @@ Most shortcuts are independent symbols. However, `'s`, `'r`, `'l`, and `'sq` are
 `$'s AB'c's CD$` `->` `$\overline{AB}\cong\overline{CD}$`
 
 ## Fractions
-In the special case of fractions, use brackets (`{}`): `'f{1}{2}='f{2}{4}='f{\pi}{\tau}`
+In the special case of fractions, use brackets (`{}`): `$'f{1}{2}='f{2}{4}='f{\pi}{\tau}$`
 # Normal Mode
 In normal mode (no dollar signs), shortcuts work much the same, except instead of outputting LaTeX commands, they will output normal text names:
 
