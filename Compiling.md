@@ -44,6 +44,7 @@ That means item 2 of the list is `$x=45$`. Now say you have a proof numbered 5 t
     \setcounter{enumi}{1}
     \item $x=45$
     \setcounter{enumi}{4}\item.....
+    
     .....\\\end{tabular}
 \end{enumerate}
 ```
@@ -55,6 +56,7 @@ However, say you have a proof numbered 3 that should go after item 2. Keep "set 
     \setcounter{enumi}{1}
     \item $x=45$
     \item.....
+    
     .....\\\end{tabular}
 \end{enumerate}
 ```
