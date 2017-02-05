@@ -18,6 +18,7 @@
 * nper: Not perpendicular (`\not\perp`)
 
 # Keyboard Shortcuts
+> Note: On macOS, use `Cmd` instead of `Ctrl`
 * New file: `Ctrl - N`
 * Open file: `Ctrl - O`
 * Save file: `Ctrl - S`
