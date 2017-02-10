@@ -34,3 +34,5 @@ Undo and redo | `Ctrl-Z` and `Ctrl - Y`
 Target movement | `Ctrl - Up` and `Ctrl - Down`
 Insert and remove | `Ctrl - Equals` and `Ctrl - Hyphen`
 Insert at end | `Ctrl - Enter`
+
+Default shortcuts are OS-specific
