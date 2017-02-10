@@ -18,7 +18,7 @@ In normal mode (no dollar signs), shortcuts work much the same, except instead o
 
 `Definition of 'c` `->` `Definition of congruent`
 
-All shortcuts in normal mode are independent.
+All shortcuts in normal mode are independent. If a reason line is left blank, it will be filled with "Given."
 ## Command Modifiers
 Command modifiers are represented by at signs (`@`). They append the following string to the shortcut, so `parallelogram` can be notated as `'par@ogram`, and `Corresponding parts of congruent triangles` can be notated as `Corresponding parts of 'c 't@s are 'c`.
 ## Uppercase Command
