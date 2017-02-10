@@ -1,4 +1,4 @@
-**[Home]| https://github.com/Nichodon/proof-writer/wiki**
+[Home](https://github.com/Nichodon/proof-writer/wiki)
 # Symbol Shortcuts
 Symbol | Text | Command
 --- | --- | ---
