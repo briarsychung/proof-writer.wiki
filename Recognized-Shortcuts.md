@@ -1,6 +1,6 @@
 [Home](https://github.com/Nichodon/proof-writer/wiki)
 # Symbol Shortcuts
-Symbol | Text | Command
+Symbol | Normal Mode | Math Mode
 --- | --- | ---
 a | Angle | `\angle`
 t | Triangle | `\triangle`
