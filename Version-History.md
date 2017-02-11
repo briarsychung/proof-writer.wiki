@@ -101,3 +101,7 @@
 
 # v0.10 (2-5-2017)
 * Added undoing and redoing
+
+# 0.11 (2-11-2017)
+* `.proof` now completely interchangeable
+* Changed overall look for Windows
