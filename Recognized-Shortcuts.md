@@ -23,7 +23,7 @@ sq | Square root | `\sqrt{}`
 f | Fraction | `\frac{}{}`
 
 # Keyboard Shortcuts
-> Note : On macOS, use `Cmd` instead of `Ctrl`.
+> Note: On macOS, use `Cmd` instead of `Ctrl`.
 
 Command | Shortcut
 --- | ---
