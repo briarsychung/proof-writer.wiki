@@ -103,5 +103,6 @@
 * Added undoing and redoing
 
 # 0.11 (2-11-2017)
+* Added similar symbol
 * `.proof` now completely interchangeable
 * Changed overall look for Windows
