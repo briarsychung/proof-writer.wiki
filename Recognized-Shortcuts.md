@@ -8,13 +8,14 @@ q | Quadrilateral | `\square`
 th | Therefore | `\therefore`
 d | Degree | `^{\circ}`
 m | Multiplication | `\times`
-c | Congruent | `\cong`
 par | Parallel | `\parallel`
 per | Perpendicular | `\perp`
-n | Not equal | `\ne`
-nc | Not congruent | `\ncong`
+c | Congruent | `\cong`
+sim | Similar | `\sim`
 npar | Not parallel | `\nparellel`
 nper | Not perpendicular | `\not\perp`
+nc | Not congruent | `\ncong`
+n | Not equal | `\ne`
 s | Segment | `\overline{}`
 r | Ray | `\overrightarrow{}`
 l | Line | `\overleftrightarrow{}`
