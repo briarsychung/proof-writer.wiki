@@ -16,8 +16,3 @@ The `<` is the line selector.
 
 ## Navigating
 To insert lines, move the target selector to the desired line with `Ctrl - Up` and `Ctrl - Down`. Insert or remove with `Ctrl - Equals` and `Ctrl - Hyphen`. To insert a line at the end, use `Ctrl - Enter`.
-
-# Known Bugs
-Hopefully this list will be kept short!
-* `.proof` will not save givens or proves
-* Removing lines that don't exist is possible
