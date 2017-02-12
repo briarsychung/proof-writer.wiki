@@ -101,8 +101,12 @@
 
 # v0.10 (2-5-2017)
 * Added undoing and redoing
+* Bug fixes
 
 # 0.11 (2-11-2017)
 * Added similar symbol
 * `.proof` now completely interchangeable
 * Changed overall look for Windows
+
+## 0.11.1 (2-12-2017)
+* `.proof` saves givens and proves
