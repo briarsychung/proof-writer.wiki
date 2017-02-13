@@ -1,6 +1,10 @@
 **[Home](https://github.com/Nichodon/proof-writer/wiki)**
 # Installing
-First, download the code from [here](https://github.com/Nichodon/proof-writer/blob/master/interface.py) by clicking the "Raw" button, then pressing `Ctrl - S`. Make sure it is saved as a .py file (for example, `interface.py`). Now run it. On Mac, you might need to use terminal. Save it to the desktop, then run these lines: `cd Desktop`, `python interface.py`.
+First, download the code from [here](https://github.com/Nichodon/proof-writer/blob/master/interface.py) by clicking the "Raw" button, then pressing `Ctrl - S`. Make sure it is saved as a .py file (for example, `interface.py`). Now run it.
+
+## For macOS
+A bit more work must be done. After saving the code (for example, to Documents), open Terminal, which can be found in Spotlight Search. Navigate into the folder where the file is in (for Documents, `cd Documents`), then run `python interface.py`, replacing `interface` with whatever the file is named.
+
 # The Interface
 In the header, there are three boxes. The number box is used to select the enumeration index. The two text boxes are meant for the "given" line and "to prove" line.
 
